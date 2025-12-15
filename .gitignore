@@ -1,0 +1,14 @@
+﻿# Build outputs
+**/bin/
+**/obj/
+
+# Rider / IntelliJ
+.idea/
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Logs
+*.log

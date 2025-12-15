@@ -1,0 +1,21 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EliteMilitar", "EliteMilitar\EliteMilitar.csproj", "{97DC87AC-F0BA-4737-BDAB-1F3DBD7EB370}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{5D91BA84-FAA8-448B-B87D-9B560FF886CC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{97DC87AC-F0BA-4737-BDAB-1F3DBD7EB370}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{97DC87AC-F0BA-4737-BDAB-1F3DBD7EB370}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{97DC87AC-F0BA-4737-BDAB-1F3DBD7EB370}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{97DC87AC-F0BA-4737-BDAB-1F3DBD7EB370}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{97DC87AC-F0BA-4737-BDAB-1F3DBD7EB370} = {5D91BA84-FAA8-448B-B87D-9B560FF886CC}
+	EndGlobalSection
+EndGlobal

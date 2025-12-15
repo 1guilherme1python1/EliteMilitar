@@ -1,0 +1,6 @@
+@EliteMilitar_HostAddress = http://localhost:5183
+
+GET {{EliteMilitar_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
